@@ -10,8 +10,6 @@
   home.packages = with pkgs; [
     celluloid
     spotify
-    jetbrains.clion
-    jetbrains.pycharm
     gitkraken
     cmake
     ninja
@@ -32,7 +30,6 @@
       ignores = [
         ".direnv/"
         ".envrc.local"
-        ".idea/"
         ".vscode/"
         ".venv/"
         "__pycache__/"
