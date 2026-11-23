@@ -30,7 +30,6 @@
       ignores = [
         ".direnv/"
         ".envrc.local"
-        ".vscode/"
         ".venv/"
         "__pycache__/"
         "CMakeUserPresets.json"
