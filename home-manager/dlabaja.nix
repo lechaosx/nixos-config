@@ -2,7 +2,6 @@
 {
   home.packages = with pkgs; [
     discord
-    aseprite
     lua
     stremio-linux-shell
   ];
