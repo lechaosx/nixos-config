@@ -260,10 +260,10 @@
     DFT_GRAPH_LIMIT = "4294967295";
   };
 
-  # Copilot key emits Super+Shift+F23. Single-instance mode opens the window in
-  # an already-running Ghostty instead of starting a second instance.
+  # Copilot key emits Super+Shift+XF86Assistant. Single-instance mode opens the
+  # window in an already-running Ghostty instead of starting a second instance.
   xdg.configFile."run-or-raise/shortcuts.conf".text = ''
-    <Super><Shift>F23:minimize-when-unfocused,${lib.getExe config.programs.ghostty.package} --gtk-single-instance=true,com.mitchellh.ghostty,
+    <Super><Shift>XF86Assistant:minimize-when-unfocused,${lib.getExe config.programs.ghostty.package} --gtk-single-instance=true,com.mitchellh.ghostty,
   '';
 
   dconf.settings = {
