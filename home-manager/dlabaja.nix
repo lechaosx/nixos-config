@@ -1,6 +1,7 @@
 { pkgs, ... }:
 {
   home.packages = with pkgs; [
+    chatgpt
     discord
     lua
     stremio-linux-shell
